@@ -48,8 +48,6 @@ Accurate medical image segmentation is often hindered by complex geometries and 
   <br>
   <em>Qualitative comparison of our S3H-Net with other SOTA methods. Oversegmented areas are marked in red, and under-segmented areas are marked in green.</em>
 </div>
-
-
 ---
 
 ## 📦 Dataset Preparation
@@ -79,7 +77,7 @@ Project_Root/
 │   │   └── masks/        # Ground truth masks
 │   └── Dataset_B/
 │       ├── images/
-│       └── labels/
+│       └── masks/
 ├── configs/
 │	├── default.yaml	  # Default setting of our model
 │	└── PROMISE_split.json
@@ -180,5 +178,4 @@ Output Details:
 
 ## 🙏 Acknowledgements
 This repo is based in part on the works of [SSN-PyTorch](https://github.com/perrying/ssn-pytorch) and [HGNN](https://github.com/iMoonLab/HGNN) for their open-source code. We thank the authors for their valuable contributions, which inspired and guided our implementation.
-
 
