@@ -1,11 +1,14 @@
 # S$^3$H-Net for Medical Image Segmentation
 
 > **Paper Title:** S$^3$H-Net: Injecting Hybrid Semantic-Spatial Guidance via Superpixel Hypergraphs for Medical Image Segmentation
-> **Conference:** MICCAI 2026 (Submission ID: 2653)  
+> 
+> **Conference:** MICCAI 2026 (Submission ID: 2653)
+> 
 > **Status:** 🟢 Under Double-Blind Review
 
-[![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![Lightning](https://img.shields.io/badge/Lightning-2.1.0-792DE4?logo=pytorch-lightning&logoColor=white)](https://www.pytorchlightning.ai/) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
+<div>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a> <a href="https://www.pytorchlightning.ai/"><img src="https://img.shields.io/badge/Lightning-2.1.0-792DE4?logo=lightning&logoColor=white" alt="Lightning"></a> <img src="https://img.shields.io/badge/MICCAI-2026-FFD700?logo=brain&logoColor=black" alt="MICCAI 2026"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
+</div>
 
 ## 📢 News
 - **[2026-02-27]** 🔥Paper submitted to MICCAI 2026.
@@ -91,7 +94,7 @@ Project_Root/
 └── train.py
 ```
 **Default Splitting Strategy:**
-All datasets were split into Training, Validation, and Test sets with a ratio of ` 8:1:1`, except for `PROMISE12`. For `PROMISE12`, we strictly adhered to the official challenge split provided in `PROMISE_split.json`.
+All datasets were split into Training, Validation, and Test sets with a ratio of `8:1:1`, except for `PROMISE12`. For `PROMISE12`, we strictly adhered to the official challenge split provided in `PROMISE_split.json`.
 
 **Custom Splitting:**
 If you wish to customize the data partitioning, simply create a JSON configuration file (e.g., `my_split.json`) with the following structure:
@@ -183,6 +186,7 @@ Output Details:
 
 ## 🙏 Acknowledgements
 This repo is based in part on the works of [SSN-PyTorch](https://github.com/perrying/ssn-pytorch), [HGNN](https://github.com/iMoonLab/HGNN) and [ViHGNN](https://github.com/VITA-Group/ViHGNN) for their open-source code. We thank the authors for their valuable contributions, which inspired and guided our implementation.
+
 
 
 
