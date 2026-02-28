@@ -59,9 +59,9 @@ We conduct comprehensive experiments on **six public datasets** across **five me
 | Dataset               | Modality   | Target Structure |     Samples      |                           Download                           |
 | :-------------------- | :--------- | :--------------: | :--------------: | :----------------------------------------------------------: |
 | **CVC-ClinicDB**      | Endoscopy  |      Polyp       |       612        | [Official Link](https://polyp.grand-challenge.org/CVCClinicDB/) |
-| **ETIS-LaribPolypDB** | Endoscopy  |      Polyp       |       196        |                 [Kaggle](ETIS-LaribPolypDB)                  |
+| **ETIS-LaribPolypDB** | Endoscopy  |      Polyp       |       196        |                 [Kaggle](https://www.kaggle.com/datasets/nguyenvoquocduong/etis-laribpolypdb)                  |
 | **ISIC2018**          | Dermoscopy |   Skin Lesion    |      2,593       | [Official Link](https://challenge.isic-archive.com/data/#2018) |
-| **USG**               | Ultrasound |      Breast      |       252        | [Official Link](https://www.cancerimagingarchive.net/collection/breast-lesions-usg/) |
+| **USG**               | Ultrasound |      Breast Cancer      |       252        | [Official Link](https://www.cancerimagingarchive.net/collection/breast-lesions-usg/) |
 | **DSB2018**           | Microscopy |      Nuclei      |       670        |                       [Kaggle](https://www.kaggle.com/competitions/data-science-bowl-2018/data)                       |
 | **PROMISE12**         | MRI        |     Prostate     | 80 (2172 slices) |                       [Official Link](https://promise12.grand-challenge.org/)                       |
 > [!TIP]
@@ -83,7 +83,8 @@ Project_Root/
 │	├── default.yaml	  # Default setting of our model
 │	└── PROMISE_split.json
 ├── checkpoints/          # Pre-trained weights
-├── runs/                 # Output predictions
+├── runs/                 # Logging files
+├── outputs/			  # Output predictions
 ├── src/                  # Source code
 ├── requirements.txt
 ├── test.py
@@ -118,6 +119,7 @@ Then, specify this file in your configuration (default.yaml) or via command line
 >
 >- ✅ Correct: images/001.png ↔ masks/001.png
 >- ❌ Incorrect: images/001.png ↔ masks/001_mask.png
+>
 >Mismatched filenames will result in data loading errors or incorrect pairing.
 ## 🛠️ Environment Setup
 We recommend using Python 3.10+ and PyTorch 2.0+. Our implementation is built on [PyTorch Lightning](https://lightning.ai/), a high-level framework that eliminates boilerplate code to let you focus on research logic while natively supporting scalable multi-GPU training and rigorous reproducibility.
@@ -169,7 +171,7 @@ python train.py --config configs/default.yaml
 ### 2. Evaluation / Inference
 To evaluate the trained model:
 ```bash
-python run_eval.py --config configs/default.yaml \
+python test.py --config configs/default.yaml \
 	--ckpt_path checkpoints/best.ckpt
 ```
 Output Details:
@@ -180,6 +182,7 @@ Output Details:
 ---
 
 ## 🙏 Acknowledgements
-This repo is based in part on the works of [SSN-PyTorch](https://github.com/perrying/ssn-pytorch) and [HGNN](https://github.com/iMoonLab/HGNN) for their open-source code. We thank the authors for their valuable contributions, which inspired and guided our implementation.
+This repo is based in part on the works of [SSN-PyTorch](https://github.com/perrying/ssn-pytorch), [HGNN](https://github.com/iMoonLab/HGNN) and [ViHGNN](https://github.com/VITA-Group/ViHGNN) for their open-source code. We thank the authors for their valuable contributions, which inspired and guided our implementation.
+
 
 
