@@ -7,7 +7,7 @@
 > **Status:** 🟢 Under Double-Blind Review
 
 <div>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a> <a href="https://www.pytorchlightning.ai/"><img src="https://img.shields.io/badge/Lightning-2.1.0-792DE4?logo=lightning&logoColor=white" alt="Lightning"></a> <img src="https://img.shields.io/badge/MICCAI-2026-FFD700?logo=brain&logoColor=black" alt="MICCAI 2026"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a> <a href="https://www.pytorchlightning.ai/"><img src="https://img.shields.io/badge/Lightning-2.1.0-792DE4?logo=lightning&logoColor=white" alt="Lightning"></a> <a href="https://conferences.miccai.org/2026/"><img src="https://img.shields.io/badge/MICCAI-2026-FFD700?logo=brain&logoColor=black" alt="MICCAI 2026"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
 </div>
 
 ## 📢 News
@@ -186,6 +186,7 @@ Output Details:
 
 ## 🙏 Acknowledgements
 This repo is based in part on the works of [SSN-PyTorch](https://github.com/perrying/ssn-pytorch), [HGNN](https://github.com/iMoonLab/HGNN) and [ViHGNN](https://github.com/VITA-Group/ViHGNN) for their open-source code. We thank the authors for their valuable contributions, which inspired and guided our implementation.
+
 
 
 
