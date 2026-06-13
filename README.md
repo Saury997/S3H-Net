@@ -1,6 +1,6 @@
-# S$^3$H-Net for Medical Image Segmentation
+# S3H-Net for Medical Image Segmentation
 
-> **Paper Title:** S$^3$H-Net: Injecting Hybrid Semantic-Spatial Guidance via Superpixel Hypergraphs for Medical Image Segmentation
+> **Paper Title:** S3H-Net: Injecting Hybrid Semantic-Spatial Guidance via Superpixel Hypergraphs for Medical Image Segmentation
 > 
 > **Conference:** MICCAI 2026 (Submission ID: 2653)
 > 
@@ -17,9 +17,9 @@
 ---
 
 ## **📖** Overview
-This repository contains the official PyTorch implementation of **S$^3$H-Net**, a novel architecture designed to push the boundaries of medical image segmentation by integrating **Superpixel-based Semantic-Spatial Hypergraphs**.
+This repository contains the official PyTorch implementation of **S3H-Net**, a novel architecture designed to push the boundaries of medical image segmentation by integrating **Superpixel-based Semantic-Spatial Hypergraphs**.
 
-Accurate medical image segmentation is often hindered by complex geometries and blurred boundaries. While graph-based methods have gained popularity, they often suffer from semantic ambiguity due to fixed-patch nodes and limited global context injection. S$^3$H-Net overcomes these bottlenecks through a boundary-aware and multi-scale reasoning approach.
+Accurate medical image segmentation is often hindered by complex geometries and blurred boundaries. While graph-based methods have gained popularity, they often suffer from semantic ambiguity due to fixed-patch nodes and limited global context injection. S3H-Net overcomes these bottlenecks through a boundary-aware and multi-scale reasoning approach.
 
 **Key Contributions:**
 
@@ -175,8 +175,7 @@ python train.py --config configs/default.yaml
 ### 2. Evaluation / Inference
 To evaluate the trained model:
 ```bash
-python test.py --config configs/default.yaml \
-	--ckpt_path checkpoints/best.ckpt
+python test.py --config configs/default.yaml --ckpt_path checkpoints/best.ckpt
 ```
 Output Details:
 
