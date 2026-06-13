@@ -4,14 +4,15 @@
 > 
 > **Conference:** MICCAI 2026 (Submission ID: 2653)
 > 
-> **Status:** 🟢 Under Double-Blind Review
+> **Status:** 🟢 Accept
 
 <div>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a> <a href="https://www.pytorchlightning.ai/"><img src="https://img.shields.io/badge/Lightning-2.1.0-792DE4?logo=lightning&logoColor=white" alt="Lightning"></a> <a href="https://conferences.miccai.org/2026/"><img src="https://img.shields.io/badge/MICCAI-2026-FFD700?logo=brain&logoColor=black" alt="MICCAI 2026"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.9-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a> <a href="https://www.pytorchlightning.ai/"><img src="https://img.shields.io/badge/Lightning-2.5-792DE4?logo=lightning&logoColor=white" alt="Lightning"></a> <a href="https://conferences.miccai.org/2026/"><img src="https://img.shields.io/badge/MICCAI-2026-FFD700?logo=brain&logoColor=black" alt="MICCAI 2026"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
 </div>
 
 ## 📢 News
-- **[2026-02-27]** 🔥Paper submitted to MICCAI 2026.
+- **[2026-06-13]** 🎉 **Accept!** Our paper has been accepted to MICCAI 2026!  
+- **[2026-02-27]** 📝 Paper submitted to MICCAI 2026.
 
 ---
 
@@ -128,8 +129,8 @@ Then, specify this file in your configuration (default.yaml) or via command line
 We recommend using Python 3.10+ and PyTorch 2.0+. Our implementation is built on [PyTorch Lightning](https://lightning.ai/), a high-level framework that eliminates boilerplate code to let you focus on research logic while natively supporting scalable multi-GPU training and rigorous reproducibility.
 
 ```bash
-# Step 1: Create a new isolated environment named 'S3H_Net' with Python 3.10
-conda create -n S3H_Net python=3.10 -y
+# Step 1: Create a new isolated environment named 'S3H_Net' with Python 3.12
+conda create -n S3H_Net python=3.12 -y
 
 # Step 2: Activate the environment
 conda activate S3H_Net
@@ -137,7 +138,7 @@ conda activate S3H_Net
 # Step 3: Install PyTorch & Lightning Core
 # This ensures CUDA compatibility. Adjust 'cu118' based on your GPU driver.
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
-pip install pytorch-lightning==2.1.0
+pip install lightning==2.5
 
 # Step 4: Install remaining project dependencies
 pip install -r requirements.txt
