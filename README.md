@@ -11,8 +11,9 @@
 </div>
 
 ## 📢 News
-- **[2026-06-13]** 🎉 **Accept!** Our paper has been accepted to MICCAI 2026!  
 - **[2026-02-27]** 📝 Paper submitted to MICCAI 2026.
+- **[2026-06-13]** 🎉 **Accept!** Our paper has been accepted to MICCAI 2026!
+- **[2026-07-22]** 📦 The address of the dataset cloud drive has been updated.
 
 ---
 
@@ -69,7 +70,7 @@ We conduct comprehensive experiments on **six public datasets** across **five me
 | **DSB2018**           | Microscopy |      Nuclei      |       670        |                       [Kaggle](https://www.kaggle.com/competitions/data-science-bowl-2018/data)                       |
 | **PROMISE12**         | MRI        |     Prostate     | 80 (2172 slices) |                       [Official Link](https://promise12.grand-challenge.org/)                       |
 > [!TIP]
-> **Download Propressed Data**: You can also download the data files we have collected on <u>Quark Cloud Drive</u> (will be open after double-blind review). All you need to do is replace the `datasets` directory.
+> **Download Propressed Data**: You can also download the data files we have collected on [<u>Quark Cloud Drive</u>](https://pan.quark.cn/s/88b9d5dd061e). All you need to do is replace the `datasets` directory.
 
 ### 2. Directory Structure
 Please arrange your project directory as follows:
