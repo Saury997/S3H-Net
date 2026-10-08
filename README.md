@@ -185,6 +185,27 @@ Output Details:
 
 ---
 
+## 📖 Citation
+If you find this work useful for your research, please cite our paper:
+
+**S³H-Net: Injecting Hybrid Semantic-Spatial Guidance via Superpixel Hypergraphs for Medical Image Segmentation**  
+Zongjian Yang, Lanxiang Ma, Zeli Gao, Yuqi Zhang, Jiquan Ma  
+*Medical Image Computing and Computer Assisted Intervention (MICCAI), 2026*
+
+```bibtex
+@InProceedings{yangS3Hnet,
+  author="Yang, Zongjian and Ma, Lanxiang and Gao, Zeli and Zhang, Yuqi and Ma, Jiquan",
+  title="S$^3$H-Net: Injecting Hybrid Semantic-Spatial Guidance via Superpixel Hypergraphs for Medical Image Segmentation",
+  booktitle="Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026",
+  year="2027",
+  publisher="Springer Nature Switzerland",
+  address="Cham",
+  pages="529--539",
+  isbn="978-3-032-38082-1"
+}
+
+```
+
 ## 🙏 Acknowledgements
 This repo is based in part on the works of [SSN-PyTorch](https://github.com/perrying/ssn-pytorch), [HGNN](https://github.com/iMoonLab/HGNN) and [ViHGNN](https://github.com/VITA-Group/ViHGNN) for their open-source code. We thank the authors for their valuable contributions, which inspired and guided our implementation.
 
